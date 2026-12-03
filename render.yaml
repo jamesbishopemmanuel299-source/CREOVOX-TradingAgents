@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: creovox-chatgpt-mcp
+    runtime: node
+    plan: free
+    rootDir: chatgpt-mcp
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
