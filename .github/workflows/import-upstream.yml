@@ -18,7 +18,7 @@ jobs:
       - name: Clone official upstream source
         run: |
           git clone --depth 1 https://github.com/TauricResearch/TradingAgents.git /tmp/TradingAgents
-          rsync -a --exclude='.git' /tmp/TradingAgents/ ./
+          rsync -a --exclude='.git' --exclude='.github/workflows' /tmp/TradingAgents/ ./
 
       - name: Commit and push imported source
         run: |
